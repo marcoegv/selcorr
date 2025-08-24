@@ -1,0 +1,13 @@
+Package: selcorr
+Title: Post-Selection Inference for Generalized Linear Models
+Version: 1.0
+Authors@R: person("Marco", "Cattaneo", , "marco.cattaneo@unibas.ch", 
+    role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6610-8431"))
+Description: Calculates (unconditional) post-selection confidence intervals
+    and p-values for the coefficients of (generalized) linear models.
+License: GPL-3
+Imports: MASS, methods
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.1.2
+
